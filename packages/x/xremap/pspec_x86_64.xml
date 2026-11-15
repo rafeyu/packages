@@ -1,0 +1,34 @@
+<PISI>
+    <Source>
+        <Name>xremap</Name>
+        <Homepage>https://github.com/xremap/xremap</Homepage>
+        <Packager>
+            <Name>Ramdziana</Name>
+            <Email>ramdzian@gmail.com</Email>
+        </Packager>
+        <License>mit</License>
+        <PartOf>desktop</PartOf>
+        <Summary xml:lang="en">Key remapper for Linux</Summary>
+        <Description xml:lang="en">Key remapper for Linux, supports X and Wayland</Description>
+        <Archive type="binary" sha1sum="79eb0752a961b8e0d15c77d298c97498fbc89c5a">https://sources.getsol.us/README.Solus</Archive>
+    </Source>
+    <Package>
+        <Name>xremap</Name>
+        <Summary xml:lang="en">Key remapper for Linux</Summary>
+        <Description xml:lang="en">Key remapper for Linux, supports X and Wayland</Description>
+        <PartOf>desktop</PartOf>
+        <Files>
+            <Path fileType="executable">/usr/bin/xremap</Path>
+            <Path fileType="data">/usr/share/licenses/xremap/LICENSE</Path>
+        </Files>
+    </Package>
+    <History>
+        <Update release="1">
+            <Date>2026-11-09</Date>
+            <Version>0.15.16</Version>
+            <Comment>Packaging update</Comment>
+            <Name>Ramdziana</Name>
+            <Email>ramdzian@gmail.com</Email>
+        </Update>
+    </History>
+</PISI>

@@ -1,0 +1,6 @@
+releases:
+  id: ~ # Check https://release-monitoring.org/projects/search/
+  rss: https://github.com/xremap/xremap/tags.atom
+ # No known CPE, checked 2026-10-31
+security:
+  cpe: ~
