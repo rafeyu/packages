@@ -23,9 +23,9 @@
         </Files>
     </Package>
     <History>
-        <Update release="1">
-            <Date>2026-11-09</Date>
-            <Version>0.15.16</Version>
+        <Update release="4">
+            <Date>2026-11-28</Date>
+            <Version>0.15.19</Version>
             <Comment>Packaging update</Comment>
             <Name>Ramdziana</Name>
             <Email>ramdzian@gmail.com</Email>

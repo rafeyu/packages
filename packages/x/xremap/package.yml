@@ -1,9 +1,10 @@
 # yaml-language-server: $schema=/usr/share/ypkg/schema/schema.json
 name       : xremap
-version    : 0.15.16
-release    : 1
+version    : 0.15.19
+release    : 4
 source     :
-    - https://github.com/xremap/xremap/archive/refs/tags/v0.15.16.tar.gz : bb7b78bbb71e237cb196b168eb3ba28d04af8f256dbbdf3782113eee6821433c
+    - https://github.com/xremap/xremap/archive/refs/tags/v0.15.19.tar.gz : 
+        9d715f826431822737618f831d297c37bc7e1edcf5e6487aec9e2147df864252
 homepage   : https://github.com/xremap/xremap
 license    : mit
 component  : desktop
@@ -15,6 +16,6 @@ setup      : |
     %cargo_fetch
 build      : |
     %cargo_build --features wlroots
-install    : |
+install    : |-
     install -Dm4755 target/release/xremap ${installdir}/usr/bin/xremap
     %install_license LICENSE
